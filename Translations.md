@@ -28,7 +28,7 @@ Astroid is available in the following languages
 
 
 
-If you'd like to help translate JD Builder in your language, visit the [Transifex](https://www.transifex.com/joomdev/jd-builder/dashboard/) page or fill in the following form and we'll connect https://forms.gle/hGL3kwf4PD7rsQsD.
+If you'd like to help translate JD Builder in your language, visit the [Transifex](https://www.transifex.com/joomdev/jd-builder/dashboard/) page or fill in the following form and we'll connect https://forms.gle/hGL3kwf4PD7rsQsD6.
 
 
 _P.S. We know flags don't represent languages, however, they just make this boring page a little exciting :-)._
