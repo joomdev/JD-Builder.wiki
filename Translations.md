@@ -6,6 +6,12 @@ Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/a
 
 Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
+## Slovenian (sl-SI):
+
+Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/sl-SI/jdbuilder-sl-SI-j3x.zip).
+
+Thanks to _**Ervin Bizjak**_ for helping out with the Slovenian translation.
+
 ## Dutch (nl-NL) 
  
 
@@ -17,13 +23,13 @@ Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
 Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/he-IL/jdbuilder-he-IL-j3x.zip).
 
-Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
+Thanks to _**Abo Ola**_ for helping out with the Hebrew translation.
 
 ## Polish (pl-PL) :poland: 
 
 Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/pl-PL/jdbuilder-pl-PL-j3x.zip).
 
-Thanks to _**Dariusz Tokarz**_ for helping out with the Arabic translation.
+Thanks to _**Dariusz Tokarz**_ for helping out with the Polish translation.
 
 ## Russian (ru-RU) :ru: 
 
