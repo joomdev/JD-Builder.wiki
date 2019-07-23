@@ -23,7 +23,7 @@ Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
 Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/pl-PL/jdbuilder-pl-PL-j3x.zip).
 
-Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
+Thanks to _**Dariusz Tokarz**_ for helping out with the Arabic translation.
 
 ## Russian (ru-RU) :ru: 
 
