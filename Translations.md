@@ -1,8 +1,10 @@
-Astroid is available in the following languages
+JD Builder is available in the following languages
 
 # Upcoming Translations
 ## Arabic (ar-AA) :united_arab_emirates: 
+Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/ar-AA/jdbuilder-ar-AA-j3x.zip).
 
+Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
 ## Dutch (nl-NL) 
  
@@ -13,8 +15,15 @@ Astroid is available in the following languages
 
 ## Hebrew (he-IL) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1ee-1f1f1.png" alt="hebrew-flag" width="24" height="24" /></sup> 
 
+Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/he-IL/jdbuilder-he-IL-j3x.zip).
+
+Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
 ## Polish (pl-PL) :poland: 
+
+Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/pl-PL/jdbuilder-pl-PL-j3x.zip).
+
+Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
 ## Russian (ru-RU) :ru: 
 
