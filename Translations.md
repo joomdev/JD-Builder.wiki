@@ -6,7 +6,7 @@ Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/a
 
 Thanks to _**Abo Ola**_ for helping out with the Arabic translation.
 
-## Slovenian (sl-SI)
+## Slovenian (sl-SI):slovenia:
 
 Download [here](https://github.com/joomdev/JD-Builder/blob/master/translations/sl-SI/jdbuilder-sl-SI-j3x.zip).
 
