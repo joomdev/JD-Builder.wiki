@@ -19,6 +19,7 @@ Thanks to _**Ervin Bizjak**_ for helping out with the Slovenian translation.
 
 Download [here](https://github.com/joomdev/JD-Builder/raw/master/translations/fr-FR/jdbuilder-fr-FR-j3x.zip).
 
+Thanks to _**Serge Billon**_ for helping out with the French translation.
 
 ## German (de-DE) :de:
 
