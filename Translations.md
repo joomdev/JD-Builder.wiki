@@ -17,6 +17,9 @@ Thanks to _**Ervin Bizjak**_ for helping out with the Slovenian translation.
 
 ## French (fr-FR) :fr:
 
+Download [here](https://github.com/joomdev/JD-Builder/raw/master/translations/fr-FR/jdbuilder-fr-FR-j3x.zip).
+
+
 ## German (de-DE) :de:
 
 ## Hebrew (he-IL) <sup><img src="https://www.emojibase.com/resources/img/emojis/apple/1f1ee-1f1f1.png" alt="hebrew-flag" width="24" height="24" /></sup> 
